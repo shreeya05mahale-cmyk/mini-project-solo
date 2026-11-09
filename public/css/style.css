@@ -1,0 +1,33 @@
+:root {
+    --bg: #FAF7F0;
+    --surface: #EFE6D8; 
+    --border: #D9CBB5;
+    --text: #1F1A17;
+    --muted: #6B5E52; 
+    --accent: #7A4E2D;
+    --accent-hover: #5C3A21; 
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 40px auto; 
+    max-width: 800px;
+    line-height: 1.6; 
+}
+
+h1 {
+    color: var(--accent);
+}
+
+ul {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px; 
+    color: var(--muted);
+    padding: 16px 20px 16px 40px; 
+}
+
+
+
