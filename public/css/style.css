@@ -1,11 +1,15 @@
 :root {
-    --bg: #FAF7F0;
-    --surface: #EFE6D8; 
-    --border: #D9CBB5;
-    --text: #1F1A17;
-    --muted: #6B5E52; 
-    --accent: #7A4E2D;
-    --accent-hover: #5C3A21; 
+    --bg: #FFFFFF; 
+    --surface: #F8F9FA;  
+    --border: #CFCFCF; 
+    --text: #232323; 
+    --muted: #757575; 
+    --accent: #0074E0;
+    --accent-hover: #005FB7; 
+    --pastel-blue: #BFE3F7;
+    --pastel-pink: #fbe5f0;
+    --pastel-yellow: #FBE7B2;
+    --pastel-purple: #E3D4F5;
 }
 
 body {
@@ -15,6 +19,7 @@ body {
     margin: 40px auto; 
     max-width: 800px;
     line-height: 1.6; 
+    padding: 0 20px;
 }
 
 h1 {
@@ -29,5 +34,34 @@ ul {
     padding: 16px 20px 16px 40px; 
 }
 
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    background-color: var(--bg);
+}
+
+button {
+    background-color: var(--accent); 
+    border: 1px solid black;  
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer;  
+    color: var(--text);    
+}
+
+button:hover {
+    background-color: var(--accent-hover);
+}
+
+.login-container {
+    border:1px solid var(--border);
+    padding: 40px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 360px;
+    background-color: var(--pastel-pink);
+}
 
 
