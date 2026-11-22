@@ -1,11 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&display=swap');
+
 :root {
-    --bg: #FFFFFF; 
-    --surface: #F8F9FA;  
-    --border: #CFCFCF; 
-    --text: #232323; 
-    --muted: #757575; 
+    --bg: #FFFFFF;
+    --surface: #F8F9FA;
+    --border: #CFCFCF;
+    --text: #232323;
+    --muted: #757575;
     --accent: #0074E0;
-    --accent-hover: #005FB7; 
+    --accent-hover: #005FB7;
     --pastel-blue: #BFE3F7;
     --pastel-pink: #fbe5f0;
     --pastel-yellow: #FBE7B2;
@@ -15,53 +17,76 @@
 body {
     background-color: var(--bg);
     color: var(--text);
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    margin: 40px auto; 
+    /*font-family: times, sans-serif;*/
+    font-family: 'Newsreader', serif;
+    margin: 40px auto;
     max-width: 800px;
-    line-height: 1.6; 
+    line-height: 1.6;
     padding: 0 20px;
 }
 
 h1 {
-    color: var(--accent);
+    color: var(--accent-hover);
+    line-height: 1.2;
 }
 
 ul {
     background-color: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 5px; 
+    border-radius: 5px;
     color: var(--muted);
-    padding: 16px 20px 16px 40px; 
+    padding: 16px 20px 16px 40px;
 }
 
 .login-page {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh; 
+    height: 100vh;
     background-color: var(--bg);
+    max-width: none;
+    margin: 0px;
+    padding: 0px;
+    min-height: 100vh;
 }
 
 button {
-    background-color: var(--accent); 
-    border: 1px solid black;  
-    padding: 10px 20px; 
-    border-radius: 5px; 
-    cursor: pointer;  
-    color: var(--text);    
+    background-color: var(--pastel-blue);
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: var(--text);
+    margin-top: 10px;
+    box-sizing: border-box;
+    font-family: 'Newsreader', serif;
+    width: 100%;
 }
 
 button:hover {
-    background-color: var(--accent-hover);
+    background-color: var(--accent);
+    color: white;
 }
 
 .login-container {
-    border:1px solid var(--border);
-    padding: 40px; 
-    border-radius: 10px; 
+    border: 1px solid var(--border);
+    padding: 40px;
+    border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     width: 360px;
     background-color: var(--pastel-pink);
 }
 
-
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px 20px;
+    color: #333;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    /*check transition*/
+}
